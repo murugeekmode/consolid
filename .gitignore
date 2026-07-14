@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+env/
+
+# Data — never commit real financial data
+data/*.db
+data/sample_statements/*.csv
+!data/sample_statements/example_statement.csv
+exports/*.pdf
+exports/*.csv
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+*.log
